@@ -1,0 +1,7 @@
+{
+  "balanced_no_damage_boost": 5,
+  "rescue_no_damage_boost": 1,
+  "wide_share": 0.5,
+  "building_cutoff": 0.7,
+  "grow_back_pixels": 3
+}

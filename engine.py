@@ -21,7 +21,7 @@ import segmentation_models_pytorch as smp
 REPO = "ShrutiBhatt06/DisasterSight"   # GitHub repo that holds the Release with the models
 RELEASE = "v1"                         # name (tag) of that Release
 MODEL_DIR = os.environ.get("DS_MODEL_DIR", "models")
-MODEL_FILES = ["close_model.pt", "wide_model.pt", "building_finder.pt"]
+MODEL_FILES = ["close_model.pt", "wide_model.pt", "building_finder.2.pt"]
 
 LEVELS = ["No damage", "Minor", "Major", "Destroyed"]
 COLORS = np.array([[61, 220, 132], [255, 210, 63], [255, 138, 61], [255, 59, 48]], dtype=np.uint8)

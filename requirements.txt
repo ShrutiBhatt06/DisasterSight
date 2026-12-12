@@ -1,0 +1,9 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+streamlit==1.68.0
+torch
+torchvision
+segmentation-models-pytorch
+scipy
+numpy
+pandas
+pillow
